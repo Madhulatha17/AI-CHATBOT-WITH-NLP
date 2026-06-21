@@ -1,0 +1,19 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hello!", "Hi there!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name?"],
+      "responses": ["I am an AI Chatbot."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye"],
+      "responses": ["Goodbye!"]
+    }
+  ]
+}
